@@ -1,6 +1,6 @@
 # Electrical Contract Web Tool: Handoff
 
-One page for mentors and the programming team. State as of 2026-11-05.
+One page for mentors and the programming team. State as of 2026-12-01.
 
 ## What it is
 
@@ -45,16 +45,12 @@ before running `cdk bootstrap` or adding an account-wide budget.
 
 ## Unfinished, in order
 
-1. **Review and merge TeamXbot2026 PR #432** (`ElectricalWeb`). Then change
-   TeamXbot2026's entry in `snapshotSources` (`infra/cdk.json`) from `.../ElectricalWeb`
-   to `.../main`, run `cdk deploy`, and delete the `ElectricalWeb` branch. Until then the
-   site follows the `ElectricalWeb` branch.
-2. **The 2027 season repo** (plan §13.6). The library and template work is done
+1. **The 2027 season repo** (plan §13.6). The library and template work is done
    (SeriouslyCommonLib #692, FRCRobotTemplate #96 and #97 are merged; plan §13.5), so
    a repo created from the template already has the exporter and the snapshot workflow.
    Create it, tag its contract getters with `@ReadyWhen`, and add its snapshot folder to
    `snapshotSources`.
-3. **Small data fixes** (plan §11):
+2. **Small data fixes** (plan §11):
    - Electrical: review the seeded wiring of the older robots, and check the
      wire-gauge table against the game manual.
    - Programming: remove the stale CAN ID 59, fix the `Contract2023` steering-motor
