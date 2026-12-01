@@ -144,6 +144,7 @@ function App() {
       </div>
       <div class="actions">
         <a class="button" href="print.html" target="_blank">Print / PDF</a>
+        <a class="button" href="https://github.com/Team488/electrical-contract-web/blob/main/ELECTRICAL-GUIDE.md" target="_blank" rel="noopener">Help</a>
         ${login
           ? html`<span class="who">Editing as <b>${login.name}</b></span>
                  <button class="link" onClick=${() => { api.logout(); setLogin(null); }}>Log out</button>`

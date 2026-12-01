@@ -11,6 +11,7 @@ motor types. The page shows those read-only, and students propose changes to the
 
 - **Site:** https://team488.github.io/electrical-contract-web/ (anyone can view; editing
   needs your name and the team passcode)
+- **Electrical team how-to:** [ELECTRICAL-GUIDE.md](ELECTRICAL-GUIDE.md) (also the **Help** link on the site)
 - **Full design and how-to:** `TeamXbot2026/plan_Ele_contract.md`. §12 covers day-to-day
   use, the passcode, deploying and local development. §11 lists open work and owners.
 

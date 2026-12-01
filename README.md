@@ -12,6 +12,8 @@ The Java contract in the season robot repo (`TeamXbot2026`) stays the source of 
 for the fields the robot code uses (CAN IDs, channels, motor types). The web shows
 those fields read-only, and students propose changes to them.
 
+**Electrical team: see [ELECTRICAL-GUIDE.md](ELECTRICAL-GUIDE.md) for how to use the tool.**
+
 **Mentors and new programmers: start with [HANDOFF.md](HANDOFF.md).**
 
 Design and how-to: `TeamXbot2026/plan_Ele_contract.md` (original phases: `plan_electrical_web.md`).
