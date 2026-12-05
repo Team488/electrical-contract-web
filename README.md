@@ -16,7 +16,7 @@ those fields read-only, and students propose changes to them.
 
 **Mentors and new programmers: start with [HANDOFF.md](HANDOFF.md).**
 
-Design and how-to: `TeamXbot2026/plan_Ele_contract.md` (original phases: `plan_electrical_web.md`).
+Design and how-to: `FRCRobotTemplate/docs/plan_Ele_contract.md` (original phases: `docs/plan_electrical_web.md`).
 Status: **phase 2 done (2026-10-31).** Live at https://team488.github.io/electrical-contract-web/
 with the API on AWS (account 851725533387, us-west-2, stack `ElectricalContractStack`).
 The local demo still works and uses a local API whenever the page is opened from

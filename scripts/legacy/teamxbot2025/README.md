@@ -3,7 +3,7 @@
 TeamXbot2025 predates the exporter and the snapshot workflow, so its robots were
 imported once by hand (2026-11-04, from TeamXbot2025 `main` at `05ea658`). They show on
 the site under **Repository → TeamXbot2025** and don't update on their own. Details and
-caveats: `TeamXbot2026/plan_Ele_contract.md` §13.7.
+caveats: `FRCRobotTemplate/docs/plan_Ele_contract.md` §13.7.
 
 Nothing here was committed to TeamXbot2025. To rerun the export:
 
